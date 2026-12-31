@@ -1,0 +1,9 @@
+langchain
+langchain-google-genai
+grandalf
+pydantic
+streamlit
+python-dotenv
+gradio
+langfuse
+redis
