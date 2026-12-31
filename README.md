@@ -3,7 +3,7 @@
 ## Overview
 An LLM application that turns a plain-English question and a database schema into a SQL query with an explanation.
 
-**Live demo:** 
+**Live demo:** https://text-to-sql-langchain.onrender.com
 
 ## Problem Statement
 Business users know what data they need but can't write SQL, so they depend on technical teams even for simple reports.
